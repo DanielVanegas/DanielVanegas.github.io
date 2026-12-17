@@ -196,7 +196,7 @@ h1 em, h2 em { color: var(--green); font-weight: 400; }
 
 
 /* Compatibility tokens and layout for the existing standalone map viewer. */
-:root { --bg: var(--paper); --card: var(--surface); --muted: var(--muted); --border: var(--line); --shadow: none; --accent-map: var(--green); }
+:root { --bg: var(--paper); --card: var(--surface); --border: var(--line); --shadow: none; }
 .map-wrapper{display:flex;flex-direction:column;min-height:calc(100vh - 40px);gap:12px;}
 .map-wrapper header{text-align:center;}
 .map-title{margin:0;font-size:1.8rem;font-weight:700;letter-spacing:0.5px;}
